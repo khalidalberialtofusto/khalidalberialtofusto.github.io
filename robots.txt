@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://khalidalberialtofusto.github.io/sitemap.xml
